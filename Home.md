@@ -3,8 +3,6 @@
 ## Data => Adapter => UI
 
 
-    public class MainActivity extends ActionBarActivity {
-    static String LOG_TAG="MARK987";
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -14,7 +12,6 @@
         ArrayAdapter<String> adapter = new ArrayAdapter<String>(this, android.R.layout.simple_list_item_1, items);
         ListView listView = (ListView) findViewById(R.id.listView);
         listView.setAdapter(adapter);
-        // React to user clicks on item
 
         listView.setOnItemClickListener(new AdapterView.OnItemClickListener() {
             @Override
@@ -23,7 +20,4 @@
                 Log.d(LOG_TAG,"onItemClick => "+textView.getText());
              }
         });
-
-
-
     }
