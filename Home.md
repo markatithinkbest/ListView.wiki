@@ -3,7 +3,7 @@
 ## Data => Adapter => UI
 
 
-public class MainActivity extends ActionBarActivity {
+    public class MainActivity extends ActionBarActivity {
     static String LOG_TAG="MARK987";
     @Override
     protected void onCreate(Bundle savedInstanceState) {
